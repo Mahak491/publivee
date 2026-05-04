@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This project implement a schema-driven page renderer using Next.js. Instaed of hardcoding UI Layouts, the entire page is generated dynamically from JSON schema.
 
-## Getting Started
+The goal is to demonstarate: 
+- Component abstraction
+- Clean Scehma design
+- Dynamic rendering
+- Reordering without code changes
 
-First, run the development server:
+CORE IDEA: 
+/schema/page.schema.json
+{
+    "id:"hero-1",
+    "type":"hero",
+    ...
+}
+The renderer:
+- Reads the schema
+- Map type, React Component
+- Renders section in order
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+ARCHITECTURE:
+components/
+sections/
+Hero/
+LogoStrip/
+SplitText/
+FeatureGrid/
+CTACenter/
+MetricsTestimonials/
+Footer/
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+schema/
+page.schema.json
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+compoents/registry.ts
+app/page.tsx
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+HOW RENDERER WORKS:
 
-To learn more about Next.js, take a look at the following resources:
+1. JSON Schema is imported
+2. Each Section is looped
+3. Compoennt is picked from registry
+4. Props are passed dynamically
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+RENDERING WITHOUT CODE CHANGES:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To Change Layout:
 
-## Deploy on Vercel
+[
+    {"type" :"hero"},
+    {"type" : "featureGrid"},
+    ...
+]
+just reorder JSON - UI updates automatically
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Component Design Decisions -
+- Reusable Sections
+- Same component used with different data
+- No Hardcoded content
+- Clear sepeartion of:
+    - structure(schema)
+    - presentation(Components)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+WHAT I FOCUSED ON:
+- Strong component abstraction
+- Clean JSON Schema
+- Extensible renderer
+- Matching figma layout and hierarchy
+
+WHAT WOULD I IMPROVE:
+- Add CMS Integration
+- Improves Accessbility
+- Add responsive fine-tuning
+- Convert logo to SVG assets
+
+RUN LOCALLY:
+- npm install
+- npm run dev
+
+DEPLOYEMENT: 
+Can be deployed on vercel or netlify
+
+CONCLUSION:
+This project demonstartes how a scehma-first approch enables:
+- Faster iteration
+- Non developer control
+- Scalable UI systems
