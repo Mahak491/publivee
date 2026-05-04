@@ -1,0 +1,196 @@
+[
+ {
+  "id": "hero-1",
+  "type": "hero",
+  "props": {
+    "title": "Built for the world’s finest",
+    "highlight": "publishers.",
+    "description": "From editorial teams at global magazines to digital-first newsrooms — Publive gives you the content infrastructure to move fast, stay consistent, and publish at scale.",
+    "cta": [
+      { "label": "START PUBLISHING", "variant": "primary" },
+      { "label": "SEE HOW IT WORKS", "variant": "secondary" }
+    ],
+    "stats": [
+      {
+        "label": "ARTICLES PUBLISHED TODAY",
+        "value": "2,841",
+        "change": "+12% vs yesterday"
+      },
+      {
+        "label": "AVG. PAGE LOAD TIME",
+        "value": "0.8s",
+        "change": "-340ms improvement"
+      },
+      {
+        "label": "CONTENT API UPTIME",
+        "value": "99.99%",
+        "change": "30-day rolling average"
+      }
+    ]
+  }
+},
+ {
+  "id": "features-1",
+  "type": "featureGrid",
+  "props": {
+    "description": "Publive’s content delivery system was designed alongside editors, product leads, and engineers at some of the world’s most demanding publishing organisations.",
+    "items": [
+      { "title": "Content Delivery Schema", "description": "Model any page as a JSON schema..." },
+      { "title": "CDS API", "description": "A single, consistent API..." },
+      { "title": "Multi-brand infrastructure", "description": "Run multiple brands..." },
+      { "title": "Editorial workflow", "description": "Built-in review flows..." },
+      { "title": "Next.js native", "description": "Full support..." },
+      { "title": "Performance at scale", "description": "99.99% uptime..." }
+    ]
+  }
+},
+{
+  "id": "metrics-1",
+  "type": "metricsTestimonials",
+  "props": {
+    "tag":"PUBLISHER IMPACT",
+    "title": "The numbers behind the headlines.",
+    "description": "Publishers who move to Publive see measurable improvements within the first quarter — faster builds, higher engagement, and editorial teams that finally love their CMS.",
+    "metrics": [
+      {
+        "value": "4.2×",
+        "text": "faster page build times compared to legacy CMS platforms"
+      },
+      {
+        "value": "68%",
+        "text": "reduction in time-to-publish for breaking news stories"
+      },
+      {
+        "value": "200M+",
+        "text": "content API requests served monthly across our publisher network"
+      },
+      {
+        "value": "99.99%",
+        "text": "platform uptime over trailing 12 months"
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Publive changed how our entire editorial team thinks about components. Our homepage is now a schema file — any editor can reorder it without a single engineering ticket.",
+        "name": "Shreya Rao",
+        "role": "Head of Digital Pro",
+        "initials": "SR"
+      },
+      {
+        "quote": "The CDS API is the cleanest content API I’ve worked with in 12 years of newsroom tech. Schema-first, fast, and the team actually responds when something breaks.",
+        "name": "Arjun Menon",
+        "role": "Engineering Lead",
+        "initials": "AM"
+      }
+    ]
+  }
+},
+{
+  "id": "steps-1",
+  "type": "steps",
+  "props": {
+    "tag": "HOW IT WORKS",
+    "title": {
+      "main": "From schema",
+      "highlight": "to story."
+    },
+    "steps": [
+      {
+        "number": "I",
+        "title": "Define your schema",
+        "description": "Model your page as an ordered JSON array. Each entry is a component type with its own props — hero, feed, carousel, CTA, whatever you need."
+      },
+      {
+        "number": "II",
+        "title": "Connect the CDS API",
+        "description": "Components that need live content point to a CDS API endpoint. Static components use inline props. The schema is the single source of truth."
+      },
+      {
+        "number": "III",
+        "title": "Render in Next.js",
+        "description": "Your renderer maps each schema entry to its React component. Reorder the JSON, reorder the page — no deploys, no tickets, no engineers blocked."
+      },
+      {
+        "number": "IV",
+        "title": "Editors take control",
+        "description": "Editors adjust layout, swap components, and push updates in real-time. Engineering ships infrastructure. Everyone stays in flow."
+      }
+    ]
+  }
+},
+{
+  "id": "stories-1",
+  "type": "stories",
+  "props": {
+    "tag": "PUBLISHER STORIES",
+    "title": "In good company.",
+    "highlight": "company",
+    "cta": {
+      "label": "VIEW ALL STORIES"
+    },
+    "items": [
+      {
+        "name": "Elle India",
+        "metric": "3.1×",
+        "metricLabel": "Faster homepage deploys",
+        "description": "Migrated a 9-year-old monolithic CMS to a fully schema-driven architecture in 6 weeks. The editorial team shipped 40% more stories in the first month after launch."
+      },
+      {
+        "name": "Femina",
+        "metric": "58%",
+        "metricLabel": "Drop in engineering tickets from editorial",
+        "description": "By giving editors a drag-to-reorder schema panel, Femina's engineering team reclaimed 12+ hours per week previously spent on layout change requests."
+      },
+      {
+        "name": "Mint Digital",
+        "metric": "0.7s",
+        "metricLabel": "Average article page load (P95)",
+        "description": "Mint's breaking news coverage now survives 10× traffic spikes without a single incident, thanks to Publive's CDN-first delivery and CDS API caching layer."
+      }
+    ]
+  }
+},
+{
+  "id": "cta-1",
+  "type": "ctaCenter",
+  "props": {
+    "tag": "GET STARTED",
+    "title": "Your story deserves better infrastructure.",
+    "highlight": "story",
+    "description": "Join the publishers who’ve made the move to schema-driven, API-first content delivery.",
+    "actions": [
+      { "label": "REQUEST A DEMO", "variant": "primary" },
+      { "label": "TALK TO SALES", "variant": "secondary" }
+    ],
+    "footnote": "No commitment required — 30-minute walkthrough with a publishing solutions expert"
+  }
+},
+{
+  "id": "footer-1",
+  "type": "footer",
+  "props": {
+    "brand": {
+      "name": "Publive",
+      "description": "Content delivery infrastructure for the world's most demanding publishers."
+    },
+    "columns": [
+      {
+        "title": "PLATFORM",
+        "links": ["CDS API", "Schema builder", "Component library", "Analytics", "Integrations"]
+      },
+      {
+        "title": "COMPANY",
+        "links": ["About", "Careers", "Blog", "Press"]
+      },
+      {
+        "title": "RESOURCES",
+        "links": ["Documentation", "API reference", "Publisher stories", "Support"]
+      }
+    ],
+    "bottom": {
+      "copyright": "© 2025 Publive Technologies Pvt. Ltd. All rights reserved.",
+      "links": ["Privacy", "Terms", "Security"]
+    }
+  }
+}
+]

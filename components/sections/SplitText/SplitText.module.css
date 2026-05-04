@@ -1,0 +1,17 @@
+.split {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 80px;
+  background: #f6f3ee;
+}
+
+.split h2 {
+  font-size: 48px;
+  max-width: 400px;
+}
+
+.split p {
+  max-width: 400px;
+  color: #555;
+  font-size: 16px;
+}

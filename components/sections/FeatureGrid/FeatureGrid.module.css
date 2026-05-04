@@ -1,0 +1,82 @@
+.wrapper {
+  background: #f6f3ee;
+  padding: 100px 80px;
+}
+
+/* TOP SECTION */
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #b89b5e;
+  margin-bottom: 20px;
+}
+
+.heading {
+  font-size: 56px;
+  line-height: 1.1;
+  max-width: 500px;
+  color: #111;
+}
+
+.heading span {
+  color: #b89b5e;
+  font-style: italic;
+}
+
+.desc {
+  max-width: 420px;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #e5e5e5;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  padding: 40px;
+  min-height: 220px;
+  border-right: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  background: transparent;
+}
+
+/* remove right border last column */
+.card:nth-child(3n) {
+  border-right: none;
+}
+
+/* NUMBER (faded big number top right) */
+.number {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 48px;
+  color: #e5e0d9;
+  font-weight: 500;
+}
+
+/* TEXT */
+.card h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}

@@ -1,0 +1,112 @@
+.wrapper {
+  display: flex;
+  background: #0a0a0a;
+  color: #fff;
+  padding: 100px 80px;
+}
+
+.left {
+  width: 50%;
+}
+
+.title {
+  font-size: 56px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.title span {
+  color: #b89b5e;
+  font-style: italic;
+}
+
+.desc {
+  color: #aaa;
+  max-width: 500px;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+.metrics {
+  margin-top: 40px;
+}
+
+.metricRow {
+  display: flex;
+  align-items: center;
+  padding: 25px 0;
+  border-top: 1px solid #222;
+}
+
+.metricRow:last-child {
+  border-bottom: 1px solid #222;
+}
+
+.metricValue {
+  font-size: 36px;
+  color: #b89b5e;
+  width: 120px;
+}
+
+.metricText {
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* RIGHT */
+.right {
+  width: 50%;
+  padding-left: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.testimonial {
+  position: relative;
+  padding-left: 20px;
+}
+
+.testimonial::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 2px;
+  height: 80%;
+  background: #b89b5e;
+}
+
+.quote {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #b89b5e;
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.name {
+  font-size: 14px;
+}
+
+.role {
+  font-size: 12px;
+  color: #aaa;
+}
